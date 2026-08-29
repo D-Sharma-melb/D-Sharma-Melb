@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **React, javascript, python, c, mongoDB**
 
-- 📄 Know about my experiences [www.linkedin.com/in/divyamsharmamelb](www.linkedin.com/in/divyamsharmamelb)
+- 📄 Know about my experiences [www.linkedin.com/in/divyamsharmamelb](https://www.linkedin.com/in/divyamsharmamelb)
 
 <h3 align="left">Connect with me: linkedin.com/in/divyamsharmamelb</h3>
 <p align="left">
